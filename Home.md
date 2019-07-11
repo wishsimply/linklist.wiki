@@ -1,0 +1,42 @@
+Welcome to the linklist wiki!
+
+Here are collected the most important links to WishSimply:
+* [Wishlist](https://wishsimply.com)
+* [Birthday wish list](https://wishsimply.com/l/birthdays)
+* [Christmas wish list](https://wishsimply.com/l/christmas)
+* [Wedding wish list](https://wishsimply.com/l/weddings)
+* Online [diy calendar](https://wishsimply.com/countdown-calendar)
+* [Wishlist app](https://wishsimply.com/mobile)
+* [Gift giving parties](https://wishsimply.com/gift-giving-parties)
+* [Privacy friendly services](https://wishsimply.com/other-great-services)
+* [Compare wish list services](https://wishsimply.com/compare-wishlist-services)
+* [Wish list blog from WishSimply](https://wishsimply.com/blog/all)
+* [Wish list button from WishSimply](https://wishsimply.com/browser-buttons)
+
+Tänne on kerätty WishSimplyn tärkeimmän linkit:
+* [Lahjalista](https://wishsimply.com/fi)
+* [Syntymäpäivälahjalista](https://wishsimply.com/l/birthdays/fi)
+* [Joululahjalista](https://wishsimply.com/l/christmas/fi)
+* [Häälahjalista](https://wishsimply.com/l/weddings/fi)
+* Online [tee-se-itse kalenteri](https://wishsimply.com/countdown-calendar/fi)
+* [Lahjalista sovellus](https://wishsimply.com/mobile/fi)
+* [Lahjojenantojuhlia](https://wishsimply.com/gift-giving-parties/fi)
+* [Yksityisyyttä kunnioittavia palveluita](https://wishsimply.com/other-great-services/fi)
+* [Vertaile lahjalistoja](https://wishsimply.com/compare-wishlist-services/fi)
+* [WishSimplyn lahjalista blogi](https://wishsimply.com/blog/fi/all)
+* [WishSimplyn lahjalista nappi selaimeen](https://wishsimply.com/browser-buttons/fi)
+
+
+
+Aquí se recogen los enlaces más importantes a WishSimply:
+* [Lista de deseos](https://wishsimply.com/es)
+* [Lista de deseos de cumpleaños](https://wishsimply.com/l/birthdays/es)
+* [Lista de deseos de navidad](https://wishsimply.com/l/christmas/es)
+* [Lista de deseos de la boda](https://wishsimply.com/l/weddings/es)
+* [En línea hazlo tú mismo calendario](https://wishsimply.com/countdown-calendar/es)
+* [Aplicación de lista de deseos](https://wishsimply.com/mobile/es)
+* [Fiestas de regalos](https://wishsimply.com/gift-giving-parties/es)
+* [Servicios amigables con la privacidad](https://wishsimply.com/other-great-services/es)
+* [Comparar servicios de lista de deseos](https://wishsimply.com/compare-wishlist-services/es)
+* [Lista de deseos del blog de WishSimply](https://wishsimply.com/blog/es/all)
+* [Botón de la lista de deseos de WishSimply](https://wishsimply.com/browser-buttons/es)
