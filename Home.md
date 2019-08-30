@@ -40,3 +40,22 @@ Aquí se recogen los enlaces más importantes a WishSimply:
 * [Comparar servicios de lista de deseos](https://wishsimply.com/compare-wishlist-services/es)
 * [Lista de deseos del blog de WishSimply](https://wishsimply.com/blog/es/all)
 * [Botón de la lista de deseos de WishSimply](https://wishsimply.com/browser-buttons/es)
+
+Itt összegyűjtöttük a WishSimply-hoz kapcsolódó legfontosabb linkeket:
+* [Kívánságlista](https://wishsimply.com/hu)
+* [Születésnapi kívánságlista](https://wishsimply.com/l/birthdays/hu)
+* [Karácsonyi kívánságlista](https://wishsimply.com/l/christmas/hu)
+* [Esküvői kívánságlista](https://wishsimply.com/l/weddings/hu)
+* Online [napi naptár](https://wishsimply.com/countdown-calendar/hu)
+* [Kívánságlista alkalmazás](https://wishsimply.com/mobile/hu)
+* [Ajándéktárgyak](https://wishsimply.com/gift-giving-parties/hu)
+* [Adatvédelmi barátságos szolgáltatások](https://wishsimply.com/other-great-services/hu)
+* [Kívánságlista szolgáltatások összehasonlítása](https://wishsimply.com/compare-wishlist-services/hu)
+* [WishSimply kívánságlista blogja](https://wishsimply.com/blog/all/hu)
+* [WishSimply kívánságlista gomb](https://wishsimply.com/browser-buttons/hu)
+
+***
+
+Links outside of the WishSimply site are collected to [Diigo](https://www.diigo.com/user/wishsimply)
+
+ 
