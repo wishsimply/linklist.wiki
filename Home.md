@@ -54,7 +54,7 @@ Itt összegyűjtöttük a WishSimply-hoz kapcsolódó legfontosabb linkeket:
 * [WishSimply kívánságlista blogja](https://wishsimply.com/blog/all/hu)
 * [WishSimply kívánságlista gomb](https://wishsimply.com/browser-buttons/hu)
 
-[Blog posts]
+[Blog posts](https://github.com/wishsimply/linklist/wiki/Blog-posts)
 
 ***
 
