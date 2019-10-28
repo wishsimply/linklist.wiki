@@ -1,26 +1,26 @@
-https://wishsimply.com/blog/wishsimply-introduction
-https://wishsimply.com/blog/over-1000-improvements-in-a-year
-https://wishsimply.com/blog/18-months-with-over-99-uptime
-https://wishsimply.com/blog/no-ads-ahead-in-wishsimply
-https://wishsimply.com/blog/ready-for-birthdays
-https://wishsimply.com/blog/great-services-to-protect-your-privacy
-https://wishsimply.com/blog/social-media-and-press-kit-pages-added
-https://wishsimply.com/blog/improved-wishit-buttons-coming
-https://wishsimply.com/blog/new-wishit-buttons-selected
-https://wishsimply.com/blog/amazon-starts-to-compete-directly-with-fashion-brands-too
-https://wishsimply.com/blog/netflix-raises-prices-instead-of-pushing-ads-for-users
-https://wishsimply.com/blog/a-few-videos-to-demonstrate-the-service
-https://wishsimply.com/blog/wishsimply-mobile-apps-updated
-https://wishsimply.com/blog/wishlist-service-comparison
-https://wishsimply.com/blog/wishlist-service-review-for-sokos
-https://wishsimply.com/blog/wishlist-service-review-for-stockmann
-https://wishsimply.com/blog/wishlist-service-review-for-lahjalistanet
-https://wishsimply.com/blog/countdown-calendars-in-wishsimply
-https://wishsimply.com/blog/public-wish-list-in-wishsimply
-https://wishsimply.com/blog/wish-list-service-review-for-wishlistr
-https://wishsimply.com/blog/wishsimply-releases-wordpress-plugin
-https://wishsimply.com/blog/wish-list-service-review-for-ookoodoo
-https://wishsimply.com/blog/wish-list-service-review-for-Addwish
-https://wishsimply.com/blog/wish-list-service-review-for-myWishBoard
-https://wishsimply.com/blog/wishlist-service-review-for-gifthero/
-https://wishsimply.com/blog/advent-calendar-mega-overview-2019
+[Introduction](https://wishsimply.com/blog/wishsimply-introduction)
+[Improvements in WishSimply](https://wishsimply.com/blog/over-1000-improvements-in-a-year)
+[Very high uptime](https://wishsimply.com/blog/18-months-with-over-99-uptime)
+[No ads at WishSimply](https://wishsimply.com/blog/no-ads-ahead-in-wishsimply)
+[Are you ready for Birthdays?](https://wishsimply.com/blog/ready-for-birthdays)
+[Great service to protect your privacy](https://wishsimply.com/blog/great-services-to-protect-your-privacy)
+[WishSimply in Social Media](https://wishsimply.com/blog/social-media-and-press-kit-pages-added)
+[Improved WishIT buttons coming](https://wishsimply.com/blog/improved-wishit-buttons-coming)
+[Improved WishIT buttons selected](https://wishsimply.com/blog/new-wishit-buttons-selected)
+[Amazon starts to compete with Fashion brands](https://wishsimply.com/blog/amazon-starts-to-compete-directly-with-fashion-brands-too)
+[Netflix will rise price of the service rather than show ads](https://wishsimply.com/blog/netflix-raises-prices-instead-of-pushing-ads-for-users)
+[Check how WishSimply works from videos](https://wishsimply.com/blog/a-few-videos-to-demonstrate-the-service)
+[New mobile apps at WishSimply](https://wishsimply.com/blog/wishsimply-mobile-apps-updated)
+[Compare wishlist services](https://wishsimply.com/blog/wishlist-service-comparison)
+[Sokos wishlist review](https://wishsimply.com/blog/wishlist-service-review-for-sokos)
+[Stockmann  wishlist review](https://wishsimply.com/blog/wishlist-service-review-for-stockmann)
+[Lahjalistanet  wishlist review](https://wishsimply.com/blog/wishlist-service-review-for-lahjalistanet)
+[Countdown calendars at WishSimply](https://wishsimply.com/blog/countdown-calendars-in-wishsimply)
+[Make public wish list with WishSimply](https://wishsimply.com/blog/public-wish-list-in-wishsimply)
+[Wishlistr wishlist review](https://wishsimply.com/blog/wish-list-service-review-for-wishlistr)
+[WishSimply releases Wordpress plugin](https://wishsimply.com/blog/wishsimply-releases-wordpress-plugin)
+[Ookoodoo  wishlist review](https://wishsimply.com/blog/wish-list-service-review-for-ookoodoo)
+[Addwish  wishlist review](https://wishsimply.com/blog/wish-list-service-review-for-Addwish)
+[myWishBoard  wishlist review](https://wishsimply.com/blog/wish-list-service-review-for-myWishBoard)
+[Gifthero  wishlist review](https://wishsimply.com/blog/wishlist-service-review-for-gifthero/)
+[Mega Advent calendar review](https://wishsimply.com/blog/advent-calendar-mega-overview-2019)
