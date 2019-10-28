@@ -55,7 +55,7 @@ Itt összegyűjtöttük a WishSimply-hoz kapcsolódó legfontosabb linkeket:
 * [WishSimply kívánságlista gomb](https://wishsimply.com/browser-buttons/hu)
 
 [Blog posts](https://github.com/wishsimply/linklist/wiki/Blog-posts)
-
+[Blog posts (fi)](https://github.com/wishsimply/linklist/wiki/Blog-posts-fi)
 ***
 
 Links outside of the WishSimply site are collected to [Diigo](https://www.diigo.com/user/wishsimply), [Itsmyurls](https://itsmyurls.com/wishsimply), [Papaly](https://papaly.com/categories/share?id=add9cbdb93db48558bf12d4eef923fcb) and [PearlTree](http://www.pearltrees.com/kamux/bookmarks/)
